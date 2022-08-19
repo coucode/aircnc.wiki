@@ -19,6 +19,11 @@ store = {
       spot: { spotData for the spot },
       images: { imageData for the spot by the reviewer }
     }
+  }, 
+  bookings: {
+    spotId: {
+      bookingData
+    }
   }
 }
 
