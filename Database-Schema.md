@@ -1,0 +1,1 @@
+![AirCnC Database Schema Design](https://github.com/coucode/AirBnB-clone/raw/main/backend/assets/airbnb_dbdiagram.png)
