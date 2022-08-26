@@ -1,30 +1,27 @@
 ```
 store = {
-  session: {},
+  session: {
+    user: {
+      userData (if logged in)
+    }
+  },
   spots: {
     spotId: {
-      spotData,
-      reviews: {
-        reviewId: {
-          reviewData,
-          user: { userData for the reviewer }
-        }
+      spotData, 
+      // if getting spot by id Images and Owner are included
+      Images: { 
+        imageData
+      },
+      Owner: {
+        ownerData
       }
     }
   },
   reviews: {
     reviewId: {
       reviewData,
-      user: { userData for the reviewer },
-      spot: { spotData for the spot },
-      images: { imageData for the spot by the reviewer }
-    }
-  }, 
-  bookings: {
-    spotId: {
-      bookingData
+      User: {userData for the review author}
     }
   }
 }
-
 ```
